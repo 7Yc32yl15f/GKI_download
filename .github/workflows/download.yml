@@ -26,14 +26,13 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
           sudo docker image prune --all --force || true
           df -h
-          df -h /tmp
 
       - name: 最大化建筑空间
         uses: easimon/maximize-build-space@master
         with:
-          root-reserve-mb: 12288
-          temp-reserve-mb: 4096
-          swap-size-mb: 12288
+          root-reserve-mb: 12800
+          temp-reserve-mb: 5150
+          swap-size-mb: 9216
           remove-dotnet: 'true'
           remove-android: 'true'
           remove-haskell: 'true'
