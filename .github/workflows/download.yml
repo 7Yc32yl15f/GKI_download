@@ -30,7 +30,7 @@ jobs:
       - name: 最大化建筑空间
         uses: easimon/maximize-build-space@master
         with:
-          root-reserve-mb: 12288
+          root-reserve-mb: 10240
           temp-reserve-mb: 4096
           swap-size-mb: 8200
           remove-dotnet: 'true'
