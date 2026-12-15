@@ -58,7 +58,8 @@ jobs:
         run: |
           cd kernel_workspace
           mkdir -p ${{ github.workspace }}/out_dist
-          tar -Jcf build.tar.xz build
+          cp common/Makefile ${{ github.workspace }}/out_dist
+          tar -Jcf build.tar.xz build*
           tar -Jcf proc.tar.xz common/fs/proc
           tar -Jcf fs.tar.xz common/fs
           tar -Jcf security.tar.xz common/security
