@@ -63,7 +63,7 @@ jobs:
           tar -Jcf configs.tar.xz common/arch/arm64/configs
           tar -Jcf buildfile.tar.xz common/build*
           tar -Jcf scripts.tar.xz common/scripts
-          tar -Jcf build.tar.xz build
+          tar -Jcf build.tar.xz common/build
           tar -Jcf proc.tar.xz common/fs/proc
           tar -Jcf fs.tar.xz common/fs
           tar -Jcf security.tar.xz common/security
