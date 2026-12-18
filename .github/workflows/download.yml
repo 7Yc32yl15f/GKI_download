@@ -62,6 +62,7 @@ jobs:
           cp common/tools/bazel ${{ github.workspace }}/out_dist
           tar -Jcf configs.tar.xz common/arch/arm64/configs
           tar -Jcf buildfile.tar.xz common/build*
+          tar -Jcf scripts.tar.xz common/scripts
           tar -Jcf build.tar.xz build
           tar -Jcf proc.tar.xz common/fs/proc
           tar -Jcf fs.tar.xz common/fs
