@@ -59,7 +59,6 @@ jobs:
           cd kernel_workspace
           mkdir -p ${{ github.workspace }}/out_dist
           cp common/Makefile ${{ github.workspace }}/out_dist
-          cp common/tools/bazel ${{ github.workspace }}/out_dist
           cp common/BUILD.bazel ${{ github.workspace }}/out_dist || ture
           tar -Jcf configs.tar.xz common/arch/arm64/configs
           tar -Jcf buildfile.tar.xz common/build*
